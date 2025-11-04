@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+background-color: #f5e6db;
+font-family: "Roboto", sans-serif;
+color: #959494;
+margin: 5;
+padding: 150px;
+}
+.card {
+background-color: rgb(255, 255, 255);
+max-width: 400px;
+margin: auto;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 8px rgb(255, 255, 255);
+text-align: center;
+}
+
+img {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+}
+button {
+background-color: #000000;
+color: white;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+margin-top: 10px;
+}
+button:hover {
+background-color: #6b2b34;
+}
